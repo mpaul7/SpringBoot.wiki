@@ -1,7 +1,7 @@
 Welcome to the SpringBoot wiki!
 # Spring Boot Fundamentals
 
-**Tight Coupling**
+****Tight Coupling****
 ===============
 
 **Loose Coupling**
