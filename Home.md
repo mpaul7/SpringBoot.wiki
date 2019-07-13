@@ -1,5 +1,4 @@
-Welcome to the SpringBoot wiki!
-# Spring Boot Fundamentals
+# Spring Framework  Fundamentals
 
 ### Tight Coupling
 
