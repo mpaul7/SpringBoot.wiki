@@ -1,5 +1,3 @@
-# Spring Framework  Fundamentals
-
 ### Tight Coupling
 
 
